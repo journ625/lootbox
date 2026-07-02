@@ -1,0 +1,41 @@
+# =========================================
+#   LootboxPlugin - config.yml
+# =========================================
+
+# Hány darab jutalmat húzzon a common poolból egy nyitáskor (fix szám, FÜGGETLEN attól,
+# hány elem van a common poolban). A rare poolból mindig pontosan 1 húzás történik.
+common-draws: 7
+
+# Ha true, akkor a nyitási üzenet mindenkinek kimegy a szerveren (broadcast).
+# Ha false, csak a nyitó játékos látja.
+broadcast-open-message: true
+
+# A megnyitáskor küldött üzenet felépítése.
+# Placeholderek:
+#   %player%         - a nyitó játékos neve
+#   %lootbox_name%    - a lootbox neve (setname-ből, & és &#RRGGBB színekkel)
+#   %prize%          - az adott sor jutalmának neve (additem/addcommand-nál megadott <itemname>)
+#
+# A "prize-line" annyiszor kerül kiírásra, ahány elem van a common poolban (a te
+# példádban 7 db -> 7 sor), a "rare-line" pedig a kihúzott rare jutalomhoz.
+messages:
+  open:
+    header: "&6%player%&e kinyitott egy &6%lootbox_name%&e lootboxot."
+    prize-line: "&9 > %prize%"
+    rare-line: "&9 > %prize%"
+    footer: "&7Vásárlás > /lootbox"
+
+  no-permission: "&cNincs jogosultságod ehhez a parancshoz."
+  not-enough-space: "&cNincs elég helyed az inventoryban a lootbox jutalmainak átvételéhez!"
+  lootbox-not-found: "&cNem található ilyen ID-jú lootbox: %id%"
+  lootbox-created: "&aLootbox létrehozva: %id%"
+  lootbox-empty: "&cEnnek a lootboxnak nincs (elég) jutalma beállítva."
+  hold-item-required: "&cTarts a kezedben egy tárgyat, amit be szeretnél állítani!"
+  item-added: "&aJutalom hozzáadva (%pool%): %itemname% (%percentage%%%)"
+  item-removed: "&aJutalom eltávolítva: %itemname%"
+  item-not-found: "&cNem található ilyen nevű jutalom: %itemname%"
+  name-set: "&aNév beállítva: %name%"
+  item-set: "&aMegjelenítő tárgy beállítva a(z) %id% lootboxhoz."
+  given: "&aLootbox átadva: %player% (%id%)"
+  given-all: "&aLootbox átadva mindenkinek: %id%"
+  command-added: "&aCommand jutalom hozzáadva (%pool%): %itemname% (%percentage%%%)"

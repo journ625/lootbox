@@ -1,0 +1,23 @@
+name: LootboxPlugin
+main: hu.lootbox.LootboxPlugin
+version: 1.3.0
+api-version: 1.18
+author: Claude
+description: Lootbox rendszer kettős pool-lal (common/rare), item és command jutalmakkal.
+
+commands:
+  lb:
+    description: Lootbox admin/felhasználói parancsok
+    aliases: [lootboxadmin]
+    usage: /lb help
+
+permissions:
+  lootbox.admin:
+    description: Hozzáférés a lootbox szerkesztő parancsokhoz
+    default: op
+  lootbox.give:
+    description: Lootbox adása játékosoknak
+    default: op
+  lootbox.use:
+    description: Lootbox kinyitásának joga
+    default: true

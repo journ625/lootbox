@@ -1,0 +1,9 @@
+hu\lootbox\model\LootReward$Pool.class
+hu\lootbox\util\ItemUtil.class
+hu\lootbox\model\LootReward$Type.class
+hu\lootbox\command\LootboxCommand.class
+hu\lootbox\listener\LootboxListener.class
+hu\lootbox\LootboxPlugin.class
+hu\lootbox\manager\LootboxManager.class
+hu\lootbox\model\LootReward.class
+hu\lootbox\model\Lootbox.class
